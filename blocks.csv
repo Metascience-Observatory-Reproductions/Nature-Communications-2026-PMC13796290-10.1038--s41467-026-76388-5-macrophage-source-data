@@ -1,0 +1,190 @@
+block,sheet,panel,variable,group,cells,n,first_draw,last_draw,min,max,found_by
+1,Supplementary Figure 10,Supplementary Figure 10e,ratio,0,F3:F8,6,4914,4919,0,4.5,chain
+2,Supplementary Figure 10,Supplementary Figure 10e,ratio,3,F9:F14,6,4920,4925,0,5,scan
+3,Supplementary Figure 10,Supplementary Figure 10e,ratio,7,F15:F20,6,4926,4931,21,33,scan
+4,Supplementary Figure 10,Supplementary Figure 10e,ratio,11,F21:F26,6,4932,4937,45,67,scan
+5,Supplementary Figure 10,Supplementary Figure 10e,ratio,18,F27:F32,6,4938,4943,0,5,scan
+6,Fig1,Fig1k,SDC3+CD68+ Prop.,N,A34:A44,11,5094,5104,3,7,scan
+7,Fig1,Fig1k,SDC3+CD68+ Prop.,T,A45:A55,11,5105,5115,34,56,scan
+8,Supplementary Figure 4,Supplementary Figure 4f,ratio,N,A35:A40,6,5178,5183,0,8,scan
+9,Supplementary Figure 4,Supplementary Figure 4f,ratio,T,A41:A46,6,5184,5189,35,62,scan
+10,Supplementary Figure 6,Supplementary Figure 6d,blood / ratio,ctl,A5:A10,6,5260,5265,0,2,scan
+11,Supplementary Figure 6,Supplementary Figure 6d,blood / ratio,cre,A11:A16,6,5266,5271,79,94,scan
+12,Supplementary Figure 6,Supplementary Figure 6d,blood / ratio,ctl,G5:G10,6,5358,5363,0,4,scan
+13,Supplementary Figure 6,Supplementary Figure 6d,blood / ratio,cre,G11:G16,6,5364,5369,0,7,scan
+14,Supplementary Figure 6,Supplementary Figure 6d,tissue / ratio,ctl,J5:J10,6,5386,5391,0,3,scan
+15,Supplementary Figure 6,Supplementary Figure 6d,tissue / ratio,cre,J11:J16,6,5392,5397,62,82,scan
+16,Supplementary Figure 6,Supplementary Figure 6d,tissue / ratio,ctl,D5:D10,6,5432,5437,0,4,scan
+17,Supplementary Figure 6,Supplementary Figure 6d,tissue / ratio,cre,D11:D16,6,5438,5443,18,32,scan
+18,Supplementary Figure 5,Supplementary Figure 5d,flt3 / SDC3+Mac Prop.,blood,A4:A9,6,5466,5471,0,4,scan
+19,Supplementary Figure 5,Supplementary Figure 5d,flt3 / SDC3+Mac Prop.,normal,A10:A15,6,5472,5477,0,3,scan
+20,Supplementary Figure 5,Supplementary Figure 5d,flt3 / SDC3+Mac Prop.,tumor,A16:A21,6,5478,5483,37,54,scan
+21,Supplementary Figure 5,Supplementary Figure 5e,folr2 / SDC3+Mac Prop.,blood,D4:D9,6,5512,5517,0,4,scan
+22,Supplementary Figure 5,Supplementary Figure 5e,folr2 / SDC3+Mac Prop.,normal,D10:D15,6,5518,5523,0,3,scan
+23,Supplementary Figure 5,Supplementary Figure 5e,folr2 / SDC3+Mac Prop.,tumor,D16:D21,6,5524,5529,42,75,scan
+24,Supplementary Figure 7,Supplementary Figure 7d,FOLR2+Mac Prop.,wt,A3:A8,6,5598,5603,7,15,scan
+25,Supplementary Figure 7,Supplementary Figure 7d,FOLR2+Mac Prop.,flt3,A9:A14,6,5604,5609,7,16,scan
+26,Supplementary Figure 7,Supplementary Figure 7d,FOLR2+Mac Prop.,folr2,A15:A20,6,5610,5615,6,16,scan
+27,Supplementary Figure 7,Supplementary Figure 7d,FOLR2+Mac Prop.,lyz2,A21:A26,6,5616,5621,6,16,scan
+28,Supplementary Figure 7,Supplementary Figure 7e,CCR2+ Mac,wt,D3:D8,6,5652,5657,1.5,4,chain
+29,Supplementary Figure 7,Supplementary Figure 7e,CCR2+ Mac,flt3,D9:D14,6,5658,5663,1.5,5,chain
+30,Supplementary Figure 7,Supplementary Figure 7e,CCR2+ Mac,folr2,D15:D20,6,5664,5669,1.5,3.8,chain
+31,Supplementary Figure 7,Supplementary Figure 7e,CCR2+ Mac,lyz2,D21:D26,6,5670,5675,1.5,4,chain
+32,Supplementary Figure 7,Supplementary Figure 7j,mac,wt,O3:O8,6,5680,5685,75,92,scan
+33,Supplementary Figure 7,Supplementary Figure 7j,mac,flt3,O9:O14,6,5686,5691,52,68,scan
+34,Supplementary Figure 7,Supplementary Figure 7j,mac,folr2,O15:O20,6,5692,5697,24,38,scan
+35,Supplementary Figure 7,Supplementary Figure 7j,mac,lyz2,O21:O26,6,5698,5703,0,6,scan
+36,Supplementary Figure 7,Supplementary Figure 7j,trm,wt,R3:R8,6,5968,5973,74,82,scan
+37,Supplementary Figure 7,Supplementary Figure 7j,trm,flt3,R9:R14,6,5974,5979,65,85,scan
+38,Supplementary Figure 7,Supplementary Figure 7j,trm,folr2,R15:R20,6,5980,5985,0,7,scan
+39,Supplementary Figure 7,Supplementary Figure 7j,trm,lyz2,R21:R26,6,5986,5991,0,6,scan
+40,Supplementary Figure 7,Supplementary Figure 7j,mo-mac,wt,U3:U8,6,6006,6011,74,82,scan
+41,Supplementary Figure 7,Supplementary Figure 7j,mo-mac,flt3,U9:U14,6,6012,6017,0,8,scan
+42,Supplementary Figure 7,Supplementary Figure 7j,mo-mac,folr2,U15:U20,6,6018,6023,60,90,scan
+43,Supplementary Figure 7,Supplementary Figure 7j,mo-mac,lyz2,U21:U26,6,6024,6029,0,6,scan
+44,Supplementary Figure 4,Supplementary Figure 4j,Tumor,HIF1A-,D50:D55,6,6044,6049,0,9,scan
+45,Supplementary Figure 4,Supplementary Figure 4j,Tumor,HIF1A+,D56:D61,6,6050,6055,64,82,scan
+46,Supplementary Figure 4,Supplementary Figure 4j,m_Normal,HIF1A-,A50:A55,6,6076,6081,0,6,scan
+47,Supplementary Figure 4,Supplementary Figure 4j,m_Normal,HIF1A+,A56:A61,6,6082,6087,68,86,scan
+48,Supplementary Figure 3,Supplementary Figure 3f,h_Normal / SDC3+ macrophage proportion,HIF1A neg,A4:A14,11,6114,6124,0,9,scan
+49,Supplementary Figure 3,Supplementary Figure 3f,h_Normal / SDC3+ macrophage proportion,HIF1A pos,A15:A25,11,6125,6135,24,56,scan
+50,Supplementary Figure 3,Supplementary Figure 3f,h_Tumor / SDC3+ macrophage proportion,HIF1A neg,D4:D14,11,6156,6166,0,8,scan
+51,Supplementary Figure 3,Supplementary Figure 3f,h_Tumor / SDC3+ macrophage proportion,HIF1A pos,D15:D25,11,6167,6177,69,94,scan
+52,Supplementary Figure 10,Supplementary Figure 10h,ratio,3,I9:I14,6,6198,6203,28,42,scan
+53,Supplementary Figure 10,Supplementary Figure 10h,ratio,7,I15:I20,6,6204,6209,13,25,scan
+54,Supplementary Figure 10,Supplementary Figure 10h,ratio,11,I21:I26,6,6210,6215,9,25,scan
+55,Supplementary Figure 10,Supplementary Figure 10h,ratio,18,I27:I32,6,6216,6221,0,6,scan
+56,Supplementary Figure 10,Supplementary Figure 10k,ratio,0,O3:O8,6,6228,6233,0,3,scan
+57,Supplementary Figure 10,Supplementary Figure 10k,ratio,3,O9:O14,6,6234,6239,8,15,scan
+58,Supplementary Figure 10,Supplementary Figure 10k,ratio,7,O15:O20,6,6240,6245,8,15,scan
+59,Supplementary Figure 10,Supplementary Figure 10k,ratio,11,O21:O26,6,6246,6251,6,10,scan
+60,Supplementary Figure 10,Supplementary Figure 10k,ratio,18,O27:O32,6,6252,6257,0,3,scan
+61,Supplementary Figure 10,Supplementary Figure 10l,ratio,3,R9:R14,6,6268,6273,45,65,scan
+62,Supplementary Figure 10,Supplementary Figure 10l,ratio,7,R15:R20,6,6274,6279,35,60,scan
+63,Supplementary Figure 10,Supplementary Figure 10l,ratio,11,R21:R26,6,6280,6285,20,30,scan
+64,Supplementary Figure 10,Supplementary Figure 10l,ratio,18,R27:R32,6,6286,6291,0,10,scan
+65,Supplementary Figure 10,Supplementary Figure 10i,ratio,0,L3:L8,6,6360,6365,0,4,scan
+66,Supplementary Figure 10,Supplementary Figure 10i,ratio,3,L9:L14,6,6366,6371,10,20,scan
+67,Supplementary Figure 10,Supplementary Figure 10i,ratio,7,L15:L20,6,6372,6377,18,25,scan
+68,Supplementary Figure 10,Supplementary Figure 10i,ratio,11,L21:L26,6,6378,6383,7,15,scan
+69,Supplementary Figure 10,Supplementary Figure 10i,ratio,18,L27:L32,6,6384,6389,0,10,scan
+70,Supplementary Figure 12,Supplementary Figure 12c and d,b / ratio,wt,J4:J9,6,6636,6641,6,12,scan
+71,Supplementary Figure 12,Supplementary Figure 12c and d,b / ratio,cko,J10:J15,6,6642,6647,6,13,scan
+72,Supplementary Figure 12,Supplementary Figure 12c and d,neu / ratio,wt,M4:M9,6,6878,6883,10,15,scan
+73,Supplementary Figure 12,Supplementary Figure 12c and d,neu / ratio,cko,M10:M15,6,6884,6889,10,15,scan
+74,Supplementary Figure 12,Supplementary Figure 12c and d,cd4 / ratio,wt,A4:A9,6,7106,7111,6,12,scan
+75,Supplementary Figure 12,Supplementary Figure 12c and d,cd4 / ratio,cko,A10:A15,6,7112,7117,9,19,scan
+76,Supplementary Figure 12,Supplementary Figure 12c and d,cd8 / ratio,wt,D4:D9,6,7234,7239,5,11,scan
+77,Supplementary Figure 12,Supplementary Figure 12c and d,cd8 / ratio,cko,D10:D15,6,7240,7245,10,22,scan
+78,Fig2,Fig2c,treg / ratio,wt,G4:G9,6,7348,7353,2,5,scan
+79,Fig2,Fig2c,treg / ratio,cko,G10:G15,6,7354,7359,3,7,scan
+80,Fig2,Fig2c,ifng / ratio,wt,M4:M9,6,7602,7607,2,5,scan
+81,Fig2,Fig2c,ifng / ratio,cko,M10:M15,6,7608,7613,3,6,scan
+82,Fig2,Fig2c,il17 / ratio,cko,J10:J15,6,7652,7657,0,4,scan
+83,Fig2,Fig2b,ifng / ratio,wt,A4:A9,6,7774,7779,4,7,scan
+84,Fig2,Fig2b,ifng / ratio,cko,A10:A15,6,7780,7785,6,12,scan
+85,Fig2,Fig2b,pdcd1 / ratio,wt,D4:D9,6,7804,7809,2,6,scan
+86,Fig2,Fig2b,pdcd1 / ratio,cko,D10:D15,6,7810,7815,3,7,scan
+87,Supplementary Figure 12,Supplementary Figure 12c and d,tam / ratio,cko,P10:P15,6,7910,7915,17,28,scan
+88,Fig2,Fig2g,distance,cko,G26:G31,6,8076,8081,0.13,0.35,chain
+89,Fig2,Fig2g,distance,wt,G20:G25,6,8082,8087,0.25,0.65,scan
+90,Supplementary Figure 22,Supplementary Figure 22a,lesion area,wt,A3:A8,6,11052,11057,15,25,scan
+91,Supplementary Figure 22,Supplementary Figure 22a,lesion area,cko,A9:A14,6,11058,11063,6,18,scan
+92,Fig1,Fig1f,Mac / ratio,Normal,A19:A24,6,12412,12417,0,2,scan
+93,Fig1,Fig1f,Mac / ratio,Tumor,A25:A30,6,12418,12423,7,18,scan
+94,Fig1,Fig1f,Mono / ratio,Normal,G19:G24,6,12428,12433,0,2,scan
+95,Fig1,Fig1f,Mono / ratio,Tumor,G25:G30,6,12434,12439,0,2,scan
+96,Fig1,Fig1f,CD3 / ratio,Normal,D19:D24,6,12444,12449,0,3,scan
+97,Fig1,Fig1f,CD3 / ratio,Tumor,D25:D30,6,12450,12455,0,3,scan
+98,Fig1,Fig1f,Neu / ratio,Normal,J19:J24,6,12460,12465,0,1,scan
+99,Fig1,Fig1f,Neu / ratio,Tumor,J25:J30,6,12466,12471,0,1,scan
+100,Fig1,Fig1f,B / ratio,Normal,P19:P24,6,12476,12481,0,1,scan
+101,Fig1,Fig1f,B / ratio,Tumor,P25:P30,6,12482,12487,0,1,scan
+102,Fig1,Fig1f,NK / ratio,Normal,M19:M24,6,12492,12497,0,1,scan
+103,Fig1,Fig1f,NK / ratio,Tumor,M25:M30,6,12498,12503,0,1,scan
+104,Fig1,Fig1d,SDC3+Mac prop.,hNormal,A3:A8,6,12634,12639,0,5,scan
+105,Fig1,Fig1d,SDC3+Mac prop.,hTumor,A9:A14,6,12640,12645,20,36,scan
+106,Supplementary Figure 4,Supplementary Figure 4c,marrow / ratio,N,D20:D25,6,13088,13093,0,1.5,chain
+107,Supplementary Figure 4,Supplementary Figure 4c,marrow / ratio,T,D26:D31,6,13094,13099,0,2,scan
+108,Supplementary Figure 5,Supplementary Figure 5e,lyz2 / SDC3+Mac Prop.,blood,G4:G9,6,13514,13519,0,4,scan
+109,Supplementary Figure 5,Supplementary Figure 5e,lyz2 / SDC3+Mac Prop.,normal,G10:G15,6,13520,13525,0,3,scan
+110,Supplementary Figure 5,Supplementary Figure 5e,lyz2 / SDC3+Mac Prop.,tumor,G16:G21,6,13526,13531,24,45,scan
+111,Supplementary Figure 7,Supplementary Figure 7h,area,wt,J3:J8,6,14180,14185,18,29,scan
+112,Supplementary Figure 7,Supplementary Figure 7h,area,flt3,J9:J14,6,14186,14191,15,21,scan
+113,Supplementary Figure 7,Supplementary Figure 7h,area,folr2,J15:J20,6,14192,14197,15,24,scan
+114,Supplementary Figure 7,Supplementary Figure 7h,area,lyz2,J21:J26,6,14198,14203,6,16,scan
+115,Supplementary Figure 13,Supplementary Figure 13a,il1b / ratio,wt,G4:G9,6,15116,15121,8,19,scan
+116,Supplementary Figure 13,Supplementary Figure 13a,il1b / ratio,cko,G10:G15,6,15122,15127,8,19,scan
+117,Supplementary Figure 13,Supplementary Figure 13a,b / ratio,wt,J4:J9,6,15258,15263,6,12,scan
+118,Supplementary Figure 13,Supplementary Figure 13a,b / ratio,cko,J10:J15,6,15264,15269,6,12,scan
+119,Supplementary Figure 13,Supplementary Figure 13a,neu / ratio,wt,M4:M9,6,15302,15307,38,52,scan
+120,Supplementary Figure 13,Supplementary Figure 13a,neu / ratio,cko,M10:M15,6,15308,15313,36,52,scan
+121,Supplementary Figure 13,Supplementary Figure 13a,cd3 / ratio,wt,A4:A9,6,15472,15477,8,14,scan
+122,Supplementary Figure 13,Supplementary Figure 13a,cd3 / ratio,cko,A10:A15,6,15478,15483,8,14,scan
+123,Supplementary Figure 13,Supplementary Figure 13a,nk / ratio,wt,D4:D9,6,15488,15493,2,8,scan
+124,Supplementary Figure 13,Supplementary Figure 13a,nk / ratio,cko,D10:D15,6,15494,15499,2,8,scan
+125,Supplementary Figure 13,Supplementary Figure 13c,il1b / ratio,wt,G20:G25,6,15674,15679,8,18,scan
+126,Supplementary Figure 13,Supplementary Figure 13c,il1b / ratio,cko,G26:G31,6,15680,15685,8,16,scan
+127,Supplementary Figure 13,Supplementary Figure 13c,b / ratio,wt,J20:J25,6,15774,15779,6,11,scan
+128,Supplementary Figure 13,Supplementary Figure 13c,b / ratio,cko,J26:J31,6,15780,15785,8,13,scan
+129,Supplementary Figure 13,Supplementary Figure 13b,cd3 / ratio,wt,A20:A25,6,16074,16079,11,19,scan
+130,Supplementary Figure 13,Supplementary Figure 13b,cd3 / ratio,cko,A26:A31,6,16080,16085,14,26,scan
+131,Supplementary Figure 13,Supplementary Figure 13b,nk / ratio,wt,D20:D25,6,16118,16123,4,9,scan
+132,Supplementary Figure 13,Supplementary Figure 13b,nk / ratio,cko,D26:D31,6,16124,16129,6,10,scan
+133,Supplementary Figure 13,Supplementary Figure 13d,b / ratio,wt,D36:D41,6,16320,16325,4,9,scan
+134,Supplementary Figure 13,Supplementary Figure 13d,b / ratio,cko,D42:D47,6,16326,16331,5,9,scan
+135,Supplementary Figure 13,Supplementary Figure 13d,neu / ratio,wt,G36:G41,6,16588,16593,14,26,scan
+136,Supplementary Figure 13,Supplementary Figure 13d,neu / ratio,cko,G42:G47,6,16594,16599,15,29,scan
+137,Fig2,Fig2e,ratio,wt,D20:D25,6,16788,16793,5,13,scan
+138,Fig2,Fig2e,ratio,cko,D26:D31,6,16794,16799,18,31,scan
+139,Supplementary Figure 13,Supplementary Figure 13d,il1b / ratio,wt,A36:A41,6,17088,17093,3,9,scan
+140,Supplementary Figure 13,Supplementary Figure 13c,neu / ratio,wt,M20:M25,6,17328,17333,33,42,scan
+141,Supplementary Figure 13,Supplementary Figure 13c,neu / ratio,cko,M26:M31,6,17334,17339,33,42,scan
+142,Supplementary Figure 4,Supplementary Figure 4b,Mac,T,D9:D14,6,17610,17615,12,19,scan
+143,Supplementary Figure 4,Supplementary Figure 4b,mono,T,G9:G14,6,17712,17717,0,4,scan
+144,Supplementary Figure 4,Supplementary Figure 4b,neu,T,J9:J14,6,17756,17761,0,1,scan
+145,Supplementary Figure 4,Supplementary Figure 4b,cd3,N,M3:M8,6,17794,17799,0,1,scan
+146,Supplementary Figure 4,Supplementary Figure 4b,nk,T,P9:P14,6,17830,17835,0,1,scan
+147,Supplementary Figure 4,Supplementary Figure 4b,b,N/T,S3:S14,12,17910,17921,0,1.5,scan
+148,Supplementary Figure 4,Supplementary Figure 4a,ratio,N,A3:A8,6,18040,18045,0,5,scan
+149,Supplementary Figure 4,Supplementary Figure 4a,ratio,T,A9:A14,6,18046,18051,26,36,scan
+150,Supplementary Figure 13,Supplementary Figure 13d,nk / ratio,wt,J36:J41,6,18488,18493,2,5,scan
+151,Supplementary Figure 13,Supplementary Figure 13d,nk / ratio,cko,J42:J47,6,18494,18499,3,6.5,chain
+152,Supplementary Figure 16,Supplementary Figure 16c,lesion area,wt,D3:D8,6,19418,19423,13,28,scan
+153,Supplementary Figure 16,Supplementary Figure 16c,lesion area,cko,D9:D14,6,19424,19429,8,18,scan
+154,Supplementary Figure 16,Supplementary Figure 16c,lesion area,wt+loxi,D15:D20,6,19430,19435,8,18,scan
+155,Supplementary Figure 16,Supplementary Figure 16c,lesion area,cko+loxi,D21:D26,6,19436,19441,6,14,scan
+156,Supplementary Figure 16,Supplementary Figure 16f,foxp3 / ratio,wt,S5:S10,6,20098,20103,0,6,scan
+157,Supplementary Figure 16,Supplementary Figure 16f,foxp3 / ratio,cko,S11:S16,6,20104,20109,3,9,scan
+158,Supplementary Figure 16,Supplementary Figure 16f,foxp3 / ratio,wt+loxi,S17:S22,6,20110,20115,3,9,scan
+159,Supplementary Figure 16,Supplementary Figure 16f,foxp3 / ratio,cko+loxi,S23:S28,6,20116,20121,4,10,scan
+160,Supplementary Figure 16,Supplementary Figure 16f,il17 / ratio,wt,V5:V10,6,20230,20235,0,5,scan
+161,Supplementary Figure 16,Supplementary Figure 16f,il17 / ratio,cko,V11:V16,6,20236,20241,3,7,scan
+162,Supplementary Figure 16,Supplementary Figure 16f,il17 / ratio,wt+loxi,V17:V22,6,20242,20247,3,7,scan
+163,Supplementary Figure 16,Supplementary Figure 16f,il17 / ratio,cko+loxi,V23:V28,6,20248,20253,4,8,scan
+164,Supplementary Figure 16,Supplementary Figure 16f,ifng / ratio,wt,Y5:Y10,6,20726,20731,3,7,scan
+165,Supplementary Figure 16,Supplementary Figure 16f,ifng / ratio,cko,Y11:Y16,6,20732,20737,6,13,scan
+166,Supplementary Figure 16,Supplementary Figure 16f,ifng / ratio,wt+loxi,Y17:Y22,6,20738,20743,6,13,scan
+167,Supplementary Figure 16,Supplementary Figure 16f,ifng / ratio,cko+loxi,Y23:Y28,6,20744,20749,7,15,scan
+168,Fig3,Fig3i,tsmod,Uninfected,R3:R8,6,20985,20990,1000,1500,scan
+169,Supplementary Figure 16,Supplementary Figure 16f,pd1 / ratio,wt,AB5:AB10,6,20988,20993,3,7,scan
+170,Fig3,Fig3i,tsmod,SDC3-TSMod,R9:R14,6,20991,20996,20000,30000,scan
+171,Fig3,Fig3i,tsmod,ctl,R15:R20,6,20997,21002,20000,30000,scan
+172,Supplementary Figure 16,Supplementary Figure 16f,pd1 / ratio,cko+loxi,AB23:AB28,6,21006,21011,5,12,scan
+173,Supplementary Figure 19,Supplementary Figure 19n,ratio,ACT1,G3:G8,6,23212,23217,15,24,scan
+174,Supplementary Figure 19,Supplementary Figure 19n,ratio,ACT2,G9:G14,6,23218,23223,8,18,scan
+175,Fig5,Fig5p,ratio,ACT1,L3:L8,6,23234,23239,12,18,scan
+176,Fig5,Fig5p,ratio,ACT2,L9:L14,6,23240,23245,8,15,scan
+177,Fig5,Fig5p,ratio,ACT3,L15:L20,6,23246,23251,11,16,scan
+178,Fig6,Fig6n,tnfa / con,ctl,S4:S9,6,23334,23339,300,500,scan
+179,Fig6,Fig6n,tnfa / con,CD58-Fc,S10:S15,6,23340,23345,500,800,scan
+180,Fig6,Fig6n,tnfa / con,TREM2-Fc,S16:S21,6,23346,23351,100,300,scan
+181,Fig6,Fig6n,tnfa / con,Combo-Fc,S22:S27,6,23352,23357,300,600,scan
+182,Fig6,Fig6n,ifng / con,ctl,M4:M9,6,23596,23601,500,1000,scan
+183,Fig6,Fig6n,ifng / con,CD58-Fc,M10:M15,6,23602,23607,1000,2000,scan
+184,Fig6,Fig6n,ifng / con,TREM2-Fc,M16:M21,6,23608,23613,100,400,scan
+185,Fig6,Fig6n,ifng / con,Combo-Fc,M22:M27,6,23614,23619,400,800,scan
+186,Fig6,Fig6n,gzmb / con,ctl,P4:P9,6,24300,24305,400,800,scan
+187,Fig6,Fig6n,gzmb / con,CD58-Fc,P10:P15,6,24306,24311,750,1300,scan
+188,Fig6,Fig6n,gzmb / con,TREM2-Fc,P16:P21,6,24312,24317,150,350,scan
+189,Fig6,Fig6n,gzmb / con,Combo-Fc,P22:P27,6,24318,24323,500,750,scan

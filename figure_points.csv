@@ -1,0 +1,406 @@
+panel,subplot,group,x_pt,y_pt,value
+Fig. 1f,Mac.,n,404.0,219.0,2.5376
+Fig. 1f,Mac.,n,404.83,219.5,2.2618
+Fig. 1f,Mac.,n,405.83,221.58,1.1125
+Fig. 1f,Mac.,n,405.33,222.17,0.7907
+Fig. 1f,Mac.,n,405.17,222.33,0.6987
+Fig. 1f,Mac.,t,413.83,190.67,18.1683
+Fig. 1f,Mac.,t,414.17,192.0,17.4327
+Fig. 1f,Mac.,t,415.06,202.56,11.6095
+Fig. 1f,Mac.,t,415.28,207.11,9.0964
+Fig. 1f,Mono.,n,449.92,191.17,1.7444
+Fig. 1f,Mono.,n,449.33,191.33,1.7353
+Fig. 1f,Mono.,n,450.5,204.17,1.0339
+Fig. 1f,Mono.,n,450.25,204.33,1.0248
+Fig. 1f,Mono.,n,450.0,204.5,1.0157
+Fig. 1f,Mono.,n,448.0,216.17,0.3781
+Fig. 1f,Mono.,n,447.5,217.67,0.2961
+Fig. 1f,Mono.,t,460.67,190.17,1.7991
+Fig. 1f,Mono.,t,459.67,192.83,1.6533
+Fig. 1f,Mono.,t,461.0,195.08,1.5303
+Fig. 1f,Mono.,t,460.17,197.83,1.3801
+Fig. 1f,Mono.,t,458.58,201.33,1.1888
+Fig. 1f,Mono.,t,460.67,208.08,0.8199
+Fig. 1f,Neu.,n,496.42,193.75,0.8879
+Fig. 1f,Neu.,n,494.67,194.33,0.8705
+Fig. 1f,Neu.,n,494.33,202.5,0.6272
+Fig. 1f,Neu.,n,495.5,218.5,0.1504
+Fig. 1f,Neu.,t,504.83,192.67,0.9202
+Fig. 1f,Neu.,t,505.0,192.83,0.9152
+Fig. 1f,Neu.,t,504.83,196.33,0.811
+Fig. 1f,Neu.,t,504.25,198.5,0.7464
+Fig. 1f,Neu.,t,504.0,198.67,0.7414
+Fig. 1f,Neu.,t,503.67,218.92,0.138
+Fig. 1f,Neu.,t,504.58,220.83,0.0809
+Fig. 1f,CD3.,n,403.58,243.92,2.4537
+Fig. 1f,CD3.,n,403.92,248.08,2.06
+Fig. 1f,CD3.,n,405.39,252.56,1.6374
+Fig. 1f,CD3.,n,404.08,259.17,1.0126
+Fig. 1f,CD3.,n,403.92,267.92,0.1857
+Fig. 1f,CD3.,t,414.92,237.83,3.0286
+Fig. 1f,CD3.,t,416.75,239.0,2.9184
+Fig. 1f,CD3.,t,415.17,250.25,1.8552
+Fig. 1f,CD3.,t,414.5,254.58,1.4457
+Fig. 1f,CD3.,t,416.83,257.5,1.1701
+Fig. 1f,NK.,n,449.83,238.5,0.7888
+Fig. 1f,NK.,n,447.83,245.0,0.624
+Fig. 1f,NK.,n,450.28,256.06,0.3435
+Fig. 1f,NK.,n,450.17,260.5,0.2308
+Fig. 1f,NK.,n,448.75,263.92,0.1441
+Fig. 1f,NK.,t,459.92,238.67,0.7846
+Fig. 1f,NK.,t,458.92,246.17,0.5944
+Fig. 1f,NK.,t,461.42,253.67,0.4041
+Fig. 1f,NK.,t,460.25,254.33,0.3872
+Fig. 1f,NK.,t,460.89,257.11,0.3167
+Fig. 1f,B.,n,496.33,237.5,0.9778
+Fig. 1f,B.,n,494.33,238.83,0.9369
+Fig. 1f,B.,n,496.67,252.83,0.5072
+Fig. 1f,B.,n,496.67,255.08,0.4382
+Fig. 1f,B.,n,496.58,256.67,0.3896
+Fig. 1f,B.,n,496.89,267.28,0.0639
+Fig. 1f,B.,t,505.0,237.17,0.988
+Fig. 1f,B.,t,505.58,237.33,0.9829
+Fig. 1f,B.,t,505.83,237.5,0.9778
+Fig. 1f,B.,t,504.33,246.75,0.6939
+Fig. 1f,B.,t,506.0,247.25,0.6786
+Fig. 1f,B.,t,505.06,252.28,0.5243
+Fig. 1f,B.,t,505.42,256.83,0.3845
+Fig. 6n,IFNG (pg/ml),1 ctl,210.5,616.08,998.4299
+Fig. 6n,IFNG (pg/ml),1 ctl,210.33,617.17,949.3652
+Fig. 6n,IFNG (pg/ml),1 ctl,214.67,621.17,768.2031
+Fig. 6n,IFNG (pg/ml),1 ctl,215.0,623.25,673.8479
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,226.33,594.5,1975.95
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,226.17,594.67,1968.4016
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,223.83,598.67,1787.2396
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,223.67,598.83,1779.6911
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,225.67,606.67,1424.9155
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,224.33,611.83,1190.9145
+Fig. 6n,IFNG (pg/ml),2 CD58-Fc,223.33,612.33,1168.2693
+Fig. 6n,IFNG (pg/ml),3 TREM2-Fc,238.0,629.33,398.3306
+Fig. 6n,IFNG (pg/ml),3 TREM2-Fc,237.0,632.33,262.4591
+Fig. 6n,IFNG (pg/ml),3 TREM2-Fc,239.67,632.5,254.9107
+Fig. 6n,IFNG (pg/ml),3 TREM2-Fc,239.33,632.83,239.8139
+Fig. 6n,IFNG (pg/ml),4 Combo-Fc,249.33,621.67,745.5579
+Fig. 6n,IFNG (pg/ml),4 Combo-Fc,253.42,626.0,549.299
+Fig. 6n,IFNG (pg/ml),4 Combo-Fc,249.17,627.17,496.4601
+Fig. 6n,IFNG (pg/ml),4 Combo-Fc,252.67,627.83,466.2664
+Fig. 6n,GZMB (pg/ml),1 ctl,308.0,619.0,630.4127
+Fig. 6n,GZMB (pg/ml),1 ctl,310.83,620.83,578.1943
+Fig. 6n,GZMB (pg/ml),1 ctl,309.67,621.5,559.2058
+Fig. 6n,GZMB (pg/ml),1 ctl,308.0,623.67,497.4932
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,323.83,595.5,1299.7578
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,325.0,602.33,1105.1255
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,322.33,605.33,1019.6772
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,323.92,605.33,1019.6772
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,321.5,611.33,848.7806
+Fig. 6n,GZMB (pg/ml),2 CD58-Fc,322.33,611.33,848.7806
+Fig. 6n,GZMB (pg/ml),3 TREM2-Fc,337.42,629.5,331.3437
+Fig. 6n,GZMB (pg/ml),3 TREM2-Fc,334.67,631.0,288.6195
+Fig. 6n,GZMB (pg/ml),3 TREM2-Fc,336.67,633.33,222.1597
+Fig. 6n,GZMB (pg/ml),3 TREM2-Fc,335.33,633.83,207.9184
+Fig. 6n,GZMB (pg/ml),3 TREM2-Fc,333.71,634.29,194.8637
+Fig. 6n,GZMB (pg/ml),4 Combo-Fc,348.0,615.33,734.8496
+Fig. 6n,GZMB (pg/ml),4 Combo-Fc,346.0,618.5,644.6541
+Fig. 6n,GZMB (pg/ml),4 Combo-Fc,346.17,619.83,606.6771
+Fig. 6n,GZMB (pg/ml),4 Combo-Fc,347.75,620.33,592.4357
+Fig. 6n,TNFa (pg/ml),1 ctl,414.5,614.67,467.9372
+Fig. 6n,TNFa (pg/ml),1 ctl,410.25,616.0,445.4747
+Fig. 6n,TNFa (pg/ml),1 ctl,411.0,617.0,428.6278
+Fig. 6n,TNFa (pg/ml),1 ctl,411.17,617.83,414.5887
+Fig. 6n,TNFa (pg/ml),1 ctl,414.08,619.5,386.5105
+Fig. 6n,TNFa (pg/ml),1 ctl,410.08,622.5,335.9698
+Fig. 6n,TNFa (pg/ml),1 ctl,413.33,623.5,319.1229
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,427.5,595.17,796.4517
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,426.5,598.33,743.1032
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,423.25,601.5,689.7547
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,428.17,602.83,667.2921
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,424.83,611.17,526.9013
+Fig. 6n,TNFa (pg/ml),2 CD58-Fc,427.56,611.28,525.0294
+Fig. 6n,TNFa (pg/ml),3 TREM2-Fc,438.92,624.5,302.276
+Fig. 6n,TNFa (pg/ml),3 TREM2-Fc,441.17,627.83,246.1197
+Fig. 6n,TNFa (pg/ml),3 TREM2-Fc,436.67,632.0,175.9243
+Fig. 6n,TNFa (pg/ml),3 TREM2-Fc,441.03,632.47,168.0624
+Fig. 6n,TNFa (pg/ml),3 TREM2-Fc,437.17,634.33,136.6149
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,452.0,607.0,597.0967
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,453.83,610.83,532.517
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,454.5,612.67,501.631
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,453.58,616.5,437.0512
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,452.83,621.17,358.4324
+Fig. 6n,TNFa (pg/ml),4 Combo-Fc,452.67,623.83,313.5073
+Supplementary Fig. 3f,h_Normal,HIF1A-,351.67,518.67,8.9806
+Supplementary Fig. 3f,h_Normal,HIF1A-,354.0,528.67,6.3778
+Supplementary Fig. 3f,h_Normal,HIF1A-,353.83,528.83,6.3344
+Supplementary Fig. 3f,h_Normal,HIF1A-,352.17,530.17,5.9873
+Supplementary Fig. 3f,h_Normal,HIF1A-,345.17,537.5,4.0786
+Supplementary Fig. 3f,h_Normal,HIF1A-,350.12,538.1,3.9237
+Supplementary Fig. 3f,h_Normal,HIF1A-,346.5,542.25,2.8423
+Supplementary Fig. 3f,h_Normal,HIF1A-,352.0,543.17,2.6037
+Supplementary Fig. 3f,h_Normal,HIF1A-,346.0,544.67,2.2133
+Supplementary Fig. 3f,h_Normal,HIF1A-,354.0,550.67,0.6516
+Supplementary Fig. 3f,h_Normal,HIF1A-,350.17,552.33,0.2178
+Supplementary Fig. 3f,h_Normal,HIF1A+,380.83,473.0,55.2
+Supplementary Fig. 3f,h_Normal,HIF1A+,372.17,474.67,53.574
+Supplementary Fig. 3f,h_Normal,HIF1A+,381.06,476.06,52.219
+Supplementary Fig. 3f,h_Normal,HIF1A+,379.0,477.33,50.9724
+Supplementary Fig. 3f,h_Normal,HIF1A+,371.33,488.83,39.7528
+Supplementary Fig. 3f,h_Normal,HIF1A+,380.11,489.22,39.3734
+Supplementary Fig. 3f,h_Normal,HIF1A+,376.17,489.5,39.1024
+Supplementary Fig. 3f,h_Normal,HIF1A+,380.58,494.67,34.0618
+Supplementary Fig. 3f,h_Normal,HIF1A+,375.33,495.42,33.3301
+Supplementary Fig. 3f,h_Normal,HIF1A+,375.17,502.17,26.7447
+Supplementary Fig. 3f,h_Normal,HIF1A+,381.08,504.17,24.7935
+Supplementary Fig. 3f,h_Tumor,HIF1A-,452.0,525.83,7.539
+Supplementary Fig. 3f,h_Tumor,HIF1A-,455.67,527.83,7.0161
+Supplementary Fig. 3f,h_Tumor,HIF1A-,456.58,529.0,6.7111
+Supplementary Fig. 3f,h_Tumor,HIF1A-,453.5,531.0,6.1882
+Supplementary Fig. 3f,h_Tumor,HIF1A-,450.83,534.0,5.4039
+Supplementary Fig. 3f,h_Tumor,HIF1A-,453.61,536.06,4.8665
+Supplementary Fig. 3f,h_Tumor,HIF1A-,450.67,536.17,4.8375
+Supplementary Fig. 3f,h_Tumor,HIF1A-,449.67,537.83,4.4017
+Supplementary Fig. 3f,h_Tumor,HIF1A-,451.5,547.5,1.8745
+Supplementary Fig. 3f,h_Tumor,HIF1A-,449.83,553.67,0.2623
+Supplementary Fig. 3f,h_Tumor,HIF1A+,481.67,479.83,90.4068
+Supplementary Fig. 3f,h_Tumor,HIF1A+,477.5,483.67,87.2673
+Supplementary Fig. 3f,h_Tumor,HIF1A+,473.33,486.67,84.8103
+Supplementary Fig. 3f,h_Tumor,HIF1A+,480.83,488.83,83.0358
+Supplementary Fig. 3f,h_Tumor,HIF1A+,472.5,497.0,76.3473
+Supplementary Fig. 3f,h_Tumor,HIF1A+,477.83,497.83,75.6648
+Supplementary Fig. 3f,h_Tumor,HIF1A+,478.67,498.83,74.8458
+Supplementary Fig. 3f,h_Tumor,HIF1A+,481.44,501.22,72.8893
+Supplementary Fig. 3f,h_Tumor,HIF1A+,474.75,504.58,70.1365
+Supplementary Fig. 7j,SDC3+Mac Prop.,Wt,264.83,609.5,87.075
+Supplementary Fig. 7j,SDC3+Mac Prop.,Wt,267.33,613.33,81.0695
+Supplementary Fig. 7j,SDC3+Mac Prop.,Wt,265.33,614.17,79.764
+Supplementary Fig. 7j,SDC3+Mac Prop.,Wt,262.33,615.17,78.1973
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,286.83,622.5,66.7084
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,281.0,623.5,65.1418
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,283.83,625.0,62.7918
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,286.0,628.75,56.9168
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,280.75,629.5,55.7418
+Supplementary Fig. 7j,SDC3+Mac Prop.,Flt3,286.0,630.67,53.914
+Supplementary Fig. 7j,SDC3+Mac Prop.,Folr2,302.92,643.83,33.2863
+Supplementary Fig. 7j,SDC3+Mac Prop.,Folr2,299.5,646.0,29.8919
+Supplementary Fig. 7j,SDC3+Mac Prop.,Folr2,307.17,647.83,27.0197
+Supplementary Fig. 7j,SDC3+Mac Prop.,Folr2,303.5,648.33,26.2364
+Supplementary Fig. 7j,SDC3+Mac Prop.,Lyz2,320.5,663.83,1.9531
+Supplementary Fig. 7j,SDC3+Mac Prop.,Lyz2,325.83,665.25,-0.2663
+Supplementary Fig. 7j,SDC3+Mac Prop.,Lyz2,323.5,665.5,-0.658
+Supplementary Fig. 7j,SDC3+TRM Prop.,Wt,380.67,613.33,82.6136
+Supplementary Fig. 7j,SDC3+TRM Prop.,Wt,386.67,614.5,81.2063
+Supplementary Fig. 7j,SDC3+TRM Prop.,Wt,386.17,616.17,79.1958
+Supplementary Fig. 7j,SDC3+TRM Prop.,Wt,387.33,617.67,77.3864
+Supplementary Fig. 7j,SDC3+TRM Prop.,Flt3,400.17,614.33,81.4073
+Supplementary Fig. 7j,SDC3+TRM Prop.,Flt3,401.33,617.17,77.9895
+Supplementary Fig. 7j,SDC3+TRM Prop.,Flt3,405.17,624.83,68.7415
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,426.58,636.42,7.0858
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,424.83,651.33,3.8744
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,420.42,658.0,2.4392
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,421.92,659.33,2.1521
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,424.0,661.0,1.7933
+Supplementary Fig. 7j,SDC3+TRM Prop.,Folr2,420.0,668.25,0.2325
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,443.33,643.0,5.6685
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,443.67,652.42,3.6412
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,441.83,662.67,1.4345
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,441.0,664.67,1.0039
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,440.83,664.83,0.9681
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,440.67,665.0,0.9322
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,440.5,665.17,0.8963
+Supplementary Fig. 7j,SDC3+TRM Prop.,Lyz2,439.5,666.17,0.681
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Wt,510.83,613.17,81.5503
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Wt,507.67,616.0,77.3403
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,526.83,641.67,8.0484
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,531.33,645.17,6.9986
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,527.5,646.5,6.5987
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,531.17,647.33,6.3487
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,531.0,648.5,5.9988
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Flt3,528.17,656.0,3.7493
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Folr2,550.5,606.67,91.2085
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Folr2,552.0,607.67,89.7226
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Folr2,545.67,616.5,76.5973
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Folr2,548.08,619.67,71.892
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,567.17,647.5,6.2987
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,570.92,651.0,5.249
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,564.17,653.83,4.3991
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,571.0,659.33,2.7495
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,570.83,659.5,2.6995
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,567.17,660.83,2.2995
+Supplementary Fig. 7j,SDC3+Mo-Ma Prop.,Lyz2,570.33,667.0,0.4499
+Supplementary Fig. 13a,CD3T,WT,83.67,98.0,12.2698
+Supplementary Fig. 13a,CD3T,WT,81.17,115.33,11.2852
+Supplementary Fig. 13a,CD3T,WT,84.5,124.5,10.7646
+Supplementary Fig. 13a,CD3T,WT,89.0,145.5,9.5717
+Supplementary Fig. 13a,CD3T,WT,81.58,163.83,8.5303
+Supplementary Fig. 13a,CD3T,WT,86.33,172.0,8.0665
+Supplementary Fig. 13a,CD3T,cKO,115.17,103.17,11.9763
+Supplementary Fig. 13a,CD3T,cKO,119.08,110.0,11.5882
+Supplementary Fig. 13a,CD3T,cKO,116.67,127.25,10.6083
+Supplementary Fig. 13a,CD3T,cKO,115.67,132.67,10.3007
+Supplementary Fig. 13a,CD3T,cKO,111.92,140.83,9.8368
+Supplementary Fig. 13a,CD3T,cKO,115.17,162.83,8.5871
+Supplementary Fig. 13a,NK,WT,156.67,97.5,6.9029
+Supplementary Fig. 13a,NK,WT,162.33,127.33,4.972
+Supplementary Fig. 13a,NK,WT,164.83,133.33,4.5836
+Supplementary Fig. 13a,NK,WT,159.67,136.33,4.3894
+Supplementary Fig. 13a,NK,WT,163.83,169.5,2.2427
+Supplementary Fig. 13a,NK,cKO,184.42,103.33,6.5254
+Supplementary Fig. 13a,NK,cKO,184.5,122.5,5.2848
+Supplementary Fig. 13a,NK,cKO,193.33,147.42,3.6721
+Supplementary Fig. 13a,NK,cKO,196.17,163.0,2.6634
+Supplementary Fig. 13a,NK,cKO,184.83,167.67,2.3614
+Supplementary Fig. 13a,NK,cKO,186.33,172.33,2.0593
+Supplementary Fig. 13a,IL1B+ Mac,WT,244.56,105.44,16.186
+Supplementary Fig. 13a,IL1B+ Mac,WT,243.42,128.83,13.6648
+Supplementary Fig. 13a,IL1B+ Mac,WT,239.0,139.0,12.5688
+Supplementary Fig. 13a,IL1B+ Mac,WT,238.5,143.17,12.1197
+Supplementary Fig. 13a,IL1B+ Mac,WT,239.33,171.33,9.0834
+Supplementary Fig. 13a,IL1B+ Mac,cKO,263.25,96.75,17.1232
+Supplementary Fig. 13a,IL1B+ Mac,cKO,266.67,102.5,16.5034
+Supplementary Fig. 13a,IL1B+ Mac,cKO,264.61,119.56,14.6649
+Supplementary Fig. 13a,IL1B+ Mac,cKO,269.83,125.75,13.9971
+Supplementary Fig. 13a,IL1B+ Mac,cKO,265.5,128.67,13.6827
+Supplementary Fig. 13a,IL1B+ Mac,cKO,266.0,152.33,11.1315
+Supplementary Fig. 13a,B cell,WT,316.83,107.17,11.1966
+Supplementary Fig. 13a,B cell,WT,313.67,124.5,9.9302
+Supplementary Fig. 13a,B cell,WT,309.17,134.0,9.2362
+Supplementary Fig. 13a,B cell,WT,310.39,158.11,7.4746
+Supplementary Fig. 13a,B cell,WT,310.83,160.33,7.3123
+Supplementary Fig. 13a,B cell,WT,315.25,171.25,6.5147
+Supplementary Fig. 13a,B cell,cKO,344.33,96.83,11.9515
+Supplementary Fig. 13a,B cell,cKO,349.92,114.83,10.6365
+Supplementary Fig. 13a,B cell,cKO,343.67,120.92,10.192
+Supplementary Fig. 13a,B cell,cKO,346.0,145.0,8.4325
+Supplementary Fig. 13a,B cell,cKO,350.17,151.42,7.9637
+Supplementary Fig. 13a,B cell,cKO,339.33,160.17,7.3244
+Supplementary Fig. 13a,Neutrophil,WT,391.67,101.5,48.3678
+Supplementary Fig. 13a,Neutrophil,WT,384.5,126.5,44.4518
+Supplementary Fig. 13a,Neutrophil,WT,389.67,132.92,43.4466
+Supplementary Fig. 13a,Neutrophil,WT,390.5,156.33,39.7786
+Supplementary Fig. 13a,Neutrophil,WT,387.83,163.83,38.6038
+Supplementary Fig. 13a,Neutrophil,WT,387.5,164.0,38.5777
+Supplementary Fig. 13a,Neutrophil,WT,387.17,164.17,38.5516
+Supplementary Fig. 13a,Neutrophil,cKO,411.33,97.0,49.0727
+Supplementary Fig. 13a,Neutrophil,cKO,414.25,98.67,48.8116
+Supplementary Fig. 13a,Neutrophil,cKO,411.5,105.5,47.7412
+Supplementary Fig. 13a,Neutrophil,cKO,419.0,126.83,44.3995
+Supplementary Fig. 13a,Neutrophil,cKO,411.33,149.75,40.8098
+Supplementary Fig. 13a,Neutrophil,cKO,416.5,171.5,37.4029
+Supplementary Fig. 16f,IFNG+ CD4,1,88.0,398.5,2.5406
+Supplementary Fig. 16f,IFNG+ CD4,1,85.17,400.5,2.2944
+Supplementary Fig. 16f,IFNG+ CD4,1,83.33,401.33,2.1918
+Supplementary Fig. 16f,IFNG+ CD4,1,85.42,405.83,1.6377
+Supplementary Fig. 16f,IFNG+ CD4,1,84.5,412.5,0.8168
+Supplementary Fig. 16f,IFNG+ CD4,1,84.33,413.83,0.6526
+Supplementary Fig. 16f,IFNG+ CD4,2,103.17,384.83,4.2234
+Supplementary Fig. 16f,IFNG+ CD4,2,104.67,393.0,3.2179
+Supplementary Fig. 16f,IFNG+ CD4,2,104.5,393.17,3.1973
+Supplementary Fig. 16f,IFNG+ CD4,2,98.83,395.0,2.9716
+Supplementary Fig. 16f,IFNG+ CD4,2,103.0,395.0,2.9716
+Supplementary Fig. 16f,IFNG+ CD4,2,102.83,397.83,2.6227
+Supplementary Fig. 16f,IFNG+ CD4,2,101.5,402.17,2.0891
+Supplementary Fig. 16f,IFNG+ CD4,3,119.58,366.0,6.5424
+Supplementary Fig. 16f,IFNG+ CD4,3,115.83,380.17,4.7981
+Supplementary Fig. 16f,IFNG+ CD4,3,114.67,394.17,3.0742
+Supplementary Fig. 16f,IFNG+ CD4,3,120.67,398.33,2.5612
+Supplementary Fig. 16f,IFNG+ CD4,3,118.67,399.33,2.438
+Supplementary Fig. 16f,IFNG+ CD4,3,119.83,402.83,2.0071
+Supplementary Fig. 16f,IFNG+ CD4,4,134.5,371.67,5.8447
+Supplementary Fig. 16f,IFNG+ CD4,4,134.33,371.83,5.8242
+Supplementary Fig. 16f,IFNG+ CD4,4,132.5,374.0,5.5574
+Supplementary Fig. 16f,IFNG+ CD4,4,131.5,375.0,5.4342
+Supplementary Fig. 16f,IFNG+ CD4,4,131.0,375.17,5.4137
+Supplementary Fig. 16f,IFNG+ CD4,4,136.5,385.0,4.2029
+Supplementary Fig. 16f,IFNG+ CD4,4,134.83,390.33,3.5462
+Supplementary Fig. 16f,IFNG+ CD4,4,130.5,391.17,3.4436
+Supplementary Fig. 16f,FOXP3+ CD4,1,169.17,388.0,5.4694
+Supplementary Fig. 16f,FOXP3+ CD4,1,170.5,394.67,4.1435
+Supplementary Fig. 16f,FOXP3+ CD4,1,170.33,403.0,2.4861
+Supplementary Fig. 16f,FOXP3+ CD4,1,170.5,403.67,2.3535
+Supplementary Fig. 16f,FOXP3+ CD4,1,168.83,407.33,1.6242
+Supplementary Fig. 16f,FOXP3+ CD4,1,171.33,414.08,0.2818
+Supplementary Fig. 16f,FOXP3+ CD4,2,186.67,377.42,7.5743
+Supplementary Fig. 16f,FOXP3+ CD4,2,186.83,377.92,7.4748
+Supplementary Fig. 16f,FOXP3+ CD4,2,189.17,382.0,6.6627
+Supplementary Fig. 16f,FOXP3+ CD4,2,185.5,382.17,6.6295
+Supplementary Fig. 16f,FOXP3+ CD4,2,191.5,385.33,5.9997
+Supplementary Fig. 16f,FOXP3+ CD4,2,191.5,386.42,5.7843
+Supplementary Fig. 16f,FOXP3+ CD4,3,203.83,383.0,6.4638
+Supplementary Fig. 16f,FOXP3+ CD4,3,204.67,389.25,5.2208
+Supplementary Fig. 16f,FOXP3+ CD4,3,203.17,390.83,4.9059
+Supplementary Fig. 16f,FOXP3+ CD4,3,206.92,398.17,3.4474
+Supplementary Fig. 16f,FOXP3+ CD4,4,223.17,366.17,9.8117
+Supplementary Fig. 16f,FOXP3+ CD4,4,220.83,368.25,9.3974
+Supplementary Fig. 16f,FOXP3+ CD4,4,226.17,374.83,8.088
+Supplementary Fig. 16f,FOXP3+ CD4,4,222.0,377.33,7.5908
+Supplementary Fig. 16f,FOXP3+ CD4,4,220.17,384.33,6.1986
+Supplementary Fig. 16f,FOXP3+ CD4,4,220.0,387.33,5.602
+Supplementary Fig. 16f,IL17+ CD4,1,265.83,381.75,4.875
+Supplementary Fig. 16f,IL17+ CD4,1,264.0,386.0,4.2375
+Supplementary Fig. 16f,IL17+ CD4,1,260.5,395.83,2.7625
+Supplementary Fig. 16f,IL17+ CD4,1,261.67,403.33,1.6375
+Supplementary Fig. 16f,IL17+ CD4,1,262.42,414.08,0.025
+Supplementary Fig. 16f,IL17+ CD4,2,281.17,368.67,6.8375
+Supplementary Fig. 16f,IL17+ CD4,2,278.33,373.83,6.0625
+Supplementary Fig. 16f,IL17+ CD4,2,279.67,382.5,4.7625
+Supplementary Fig. 16f,IL17+ CD4,2,278.83,388.5,3.8625
+Supplementary Fig. 16f,IL17+ CD4,2,284.75,394.08,3.025
+Supplementary Fig. 16f,IL17+ CD4,3,296.5,370.83,6.5125
+Supplementary Fig. 16f,IL17+ CD4,3,296.83,371.83,6.3625
+Supplementary Fig. 16f,IL17+ CD4,3,297.0,372.08,6.325
+Supplementary Fig. 16f,IL17+ CD4,3,299.42,376.08,5.725
+Supplementary Fig. 16f,IL17+ CD4,3,300.0,386.17,4.2125
+Supplementary Fig. 16f,IL17+ CD4,3,302.75,386.5,4.1625
+Supplementary Fig. 16f,IL17+ CD4,3,296.67,390.17,3.6125
+Supplementary Fig. 16f,IL17+ CD4,4,316.83,366.17,7.2125
+Supplementary Fig. 16f,IL17+ CD4,4,319.0,368.25,6.9
+Supplementary Fig. 16f,IL17+ CD4,4,319.5,374.5,5.9625
+Supplementary Fig. 16f,IL17+ CD4,4,320.33,377.17,5.5625
+Supplementary Fig. 16f,IL17+ CD4,4,319.25,381.83,4.8625
+Supplementary Fig. 16f,IFNG+ CD8,1,385.5,400.0,6.4095
+Supplementary Fig. 16f,IFNG+ CD8,1,381.83,406.83,4.7825
+Supplementary Fig. 16f,IFNG+ CD8,1,381.67,407.75,4.5643
+Supplementary Fig. 16f,IFNG+ CD8,1,387.67,410.67,3.8698
+Supplementary Fig. 16f,IFNG+ CD8,1,387.5,410.83,3.8302
+Supplementary Fig. 16f,IFNG+ CD8,1,386.0,412.5,3.4333
+Supplementary Fig. 16f,IFNG+ CD8,2,404.67,380.17,11.1317
+Supplementary Fig. 16f,IFNG+ CD8,2,398.67,381.5,10.8143
+Supplementary Fig. 16f,IFNG+ CD8,2,404.17,388.83,9.0683
+Supplementary Fig. 16f,IFNG+ CD8,2,401.67,390.5,8.6714
+Supplementary Fig. 16f,IFNG+ CD8,2,400.17,399.17,6.6079
+Supplementary Fig. 16f,IFNG+ CD8,3,420.83,373.33,12.7587
+Supplementary Fig. 16f,IFNG+ CD8,3,420.67,373.5,12.719
+Supplementary Fig. 16f,IFNG+ CD8,3,417.5,375.5,12.2429
+Supplementary Fig. 16f,IFNG+ CD8,3,419.17,382.5,10.5762
+Supplementary Fig. 16f,IFNG+ CD8,3,418.5,393.08,8.0563
+Supplementary Fig. 16f,IFNG+ CD8,3,419.17,396.0,7.3619
+Supplementary Fig. 16f,IFNG+ CD8,3,416.17,398.75,6.7071
+Supplementary Fig. 16f,IFNG+ CD8,4,435.33,364.67,14.8222
+Supplementary Fig. 16f,IFNG+ CD8,4,438.67,368.83,13.8302
+Supplementary Fig. 16f,IFNG+ CD8,4,438.67,370.83,13.354
+Supplementary Fig. 16f,IFNG+ CD8,4,438.83,371.33,13.2349
+Supplementary Fig. 16f,IFNG+ CD8,4,434.39,380.39,11.0788
+Supplementary Fig. 16f,IFNG+ CD8,4,437.83,380.5,11.0524
+Supplementary Fig. 16f,IFNG+ CD8,4,439.0,384.58,10.0802
+Supplementary Fig. 16f,PDCD1+ CD8,1,470.5,403.83,5.0748
+Supplementary Fig. 16f,PDCD1+ CD8,1,470.33,404.0,5.0501
+Supplementary Fig. 16f,PDCD1+ CD8,1,469.33,405.17,4.8775
+Supplementary Fig. 16f,PDCD1+ CD8,1,471.33,408.33,4.409
+Supplementary Fig. 16f,PDCD1+ CD8,1,466.0,412.42,3.8049
+Supplementary Fig. 16f,PDCD1+ CD8,2,487.67,378.33,8.8476
+Supplementary Fig. 16f,PDCD1+ CD8,2,487.28,380.56,8.5188
+Supplementary Fig. 16f,PDCD1+ CD8,2,488.0,387.0,7.5653
+Supplementary Fig. 16f,PDCD1+ CD8,2,483.33,397.5,6.0118
+Supplementary Fig. 16f,PDCD1+ CD8,2,490.17,405.0,4.9022
+Supplementary Fig. 16f,PDCD1+ CD8,2,489.0,407.83,4.483
+Supplementary Fig. 16f,PDCD1+ CD8,3,507.17,378.0,8.8969
+Supplementary Fig. 16f,PDCD1+ CD8,3,501.67,383.17,8.1325
+Supplementary Fig. 16f,PDCD1+ CD8,3,501.5,388.33,7.3681
+Supplementary Fig. 16f,PDCD1+ CD8,3,506.92,394.67,6.431
+Supplementary Fig. 16f,PDCD1+ CD8,3,506.33,402.5,5.2721
+Supplementary Fig. 16f,PDCD1+ CD8,3,504.83,406.08,4.7419
+Supplementary Fig. 16f,PDCD1+ CD8,4,519.83,364.67,10.8696
+Supplementary Fig. 16f,PDCD1+ CD8,4,518.83,368.17,10.3518
+Supplementary Fig. 16f,PDCD1+ CD8,4,520.96,371.29,9.8894
+Supplementary Fig. 16f,PDCD1+ CD8,4,521.83,371.33,9.8833
+Supplementary Fig. 16f,PDCD1+ CD8,4,524.0,384.33,7.9599
+Supplementary Fig. 16f,PDCD1+ CD8,4,519.0,384.83,7.8859
+Supplementary Fig. 16f,PDCD1+ CD8,4,519.25,385.0,7.8613
