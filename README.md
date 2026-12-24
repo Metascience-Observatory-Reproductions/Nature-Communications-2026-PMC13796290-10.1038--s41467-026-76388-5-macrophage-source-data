@@ -158,7 +158,7 @@ The first and last cell of the first reproduced group on each of the 16 sheets, 
 | Supplementary Fig. 13a | 60 of 60 | — | 0 |
 | Supplementary Fig. 16f | 84 of 84 | 36 of 36 (IFNG⁺ CD4 column, not reproduced) | 0 |
 
-The 7 file values without a separate dot lie under the black error-bar caps (Fig. 1f) or under other dots (Fig. 6n). In Fig. 1f the error bars are as long as the standard error of the six file values (12 of 12 bars; for example macrophages, tumour: bar 1.61, s.e.m. 1.58, s.d. 3.86), while the legend says "Bar graphs show mean ± s.d." (`figure_error_bars.csv`).
+For Figs. 1f and 6n the script reads the axis from the centres of the tick labels, which sit slightly off the tick marks, so its list of unmatched values is approximate. Read against the tick marks, 67 of the 72 Fig. 1f values again lie on a measured dot (within 0.9 pt). Of the other 5, 3 have dots partly hidden by the black error bars (macrophages, tumour, 12.32; CD3, normal, 1.08; CD3, tumour, 1.71), and the published panel shows no dot for 2 (neutrophils, normal, 0.95; NK cells, normal, 0.82). The 2 Fig. 6n values the script leaves unmatched (TNFa, group 4, 587.1 and 426) both have a visible dot in the published panel. In Fig. 1f the error bars are as long as the standard error of the six file values (12 of 12 bars; for example macrophages, tumour: bar 1.61, s.e.m. 1.58, s.d. 3.86), while the legend says "Bar graphs show mean ± s.d." (`figure_error_bars.csv`).
 
 ## Figure overlays
 
