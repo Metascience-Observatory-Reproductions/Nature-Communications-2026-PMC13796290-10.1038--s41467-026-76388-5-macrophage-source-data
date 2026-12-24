@@ -188,7 +188,9 @@ print(f"   all five panels: {tot_r} of {tot} with published values, {tot_u} of {
 # ------------------------------------------------------------ 6. P values on main figures --
 obs("P values printed on main-figure panels (text of the article PDF), recomputed from the Source Data")
 # Printed P values, read from the article PDF's figure text (Fig. 1 on p. 3, Fig. 2 on p. 5,
-# Fig. 6 on p. 12). Tests as named in each legend.
+# Fig. 5 on p. 10, Fig. 6 on p. 12). Tests as named in each legend. Fig. 5p prints 0.016 (ACT1 vs
+# ACT2), 0.18 (ACT1 vs ACT3) and 0.019 (ACT2 vs ACT3). The Fig. 6n KI67 plot is left out: its
+# groups are not reproduced.
 FIG = [
     # label, test, printed, [(sheet, cells group 1), (sheet, cells group 2)]
     ("Fig. 1d SDC3+Mac prop. (paired t)", "paired", [5.1e-05], [("Fig1", "A3:A8", "A9:A14")]),
@@ -201,6 +203,9 @@ FIG = [
     ("Fig. 2c IFNG+ CD4 (Welch)", "welch", [0.021], [("Fig2", "M4:M9", "M10:M15")]),
     ("Fig. 2c IL17+ CD4 (Welch; wt group not reproduced)", "welch", [0.074], [("Fig2", "J4:J9", "J10:J15")]),
     ("Fig. 2e CD3+ T cells (Welch)", "welch", [3.4e-06], [("Fig2", "D20:D25", "D26:D31")]),
+    ("Fig. 2g distance (Welch)", "welch", [0.002], [("Fig2", "G20:G25", "G26:G31")]),
+    ("Fig. 5p CD8+:CD45+, three pairwise (Welch)", "welch", [0.016, 0.18, 0.019],
+     [("Fig5", "L3:L8", "L9:L14"), ("Fig5", "L3:L8", "L15:L20"), ("Fig5", "L9:L14", "L15:L20")]),
 ]
 F6 = {"ifng": "M", "gzmb": "P", "tnfa": "S"}
 F6P = {"ifng": [0.012, 2.9e-05, 0.0029, 0.00073, 0.00028, 0.001],
@@ -255,8 +260,9 @@ print(f"   in all: {all_r} of {all_n} printed P values equal the test on the pub
 # ------------------------------------------------------------ 7. Supp Fig 3f --------------
 obs("Supplementary Fig. 3f P values (read off the figure image: 3.8e-07 h_Normal, 8.4e-13 h_Tumor)")
 S3 = "Supplementary Figure 3"
-groups = {k: gen_or_pub(S3, r) for k, r in
-          {"Nn": "A4:A14", "Np": "A15:A25", "Tn": "D4:D14", "Tp": "D15:D25"}.items()}
+S3_CELLS = {"Nn": "A4:A14", "Np": "A15:A25", "Tn": "D4:D14", "Tp": "D15:D25"}
+groups = {k: gen_or_pub(S3, r) for k, r in S3_CELLS.items()}
+published = {k: pub(S3, r) for k, r in S3_CELLS.items()}
 sse = sum(((x - x.mean()) ** 2).sum() for x in groups.values())
 mse, df = sse / 40, 40
 for name, a, b, printed in (("h_Normal", "Nn", "Np", 3.8e-07), ("h_Tumor", "Tn", "Tp", 8.4e-13)):
@@ -264,7 +270,9 @@ for name, a, b, printed in (("h_Normal", "Nn", "Np", 3.8e-07), ("h_Tumor", "Tn",
     p_sidak = 1 - (1 - 2 * stats.t.sf(abs(t), df)) ** 2
     print(f"   {name}: printed {printed:g}; two-way ANOVA (no repeated measures) + Sidak {p_sidak:.2g}; "
           f"paired t {stats.ttest_rel(groups[a], groups[b]).pvalue:.2g}; "
-          f"Student t {stats.ttest_ind(groups[a], groups[b]).pvalue:.2g}  (none equals the printed value)")
+          f"Student t {stats.ttest_ind(groups[a], groups[b]).pvalue:.2g}  (none equals the printed value); "
+          f"Welch t {stats.ttest_ind(groups[a], groups[b], equal_var=False).pvalue:.2g} on the unrounded "
+          f"values, {stats.ttest_ind(published[a], published[b], equal_var=False).pvalue:.2g} on the published values")
 
 # ------------------------------------------------------------ 8. group sizes ---------------
 obs("Group sizes")
