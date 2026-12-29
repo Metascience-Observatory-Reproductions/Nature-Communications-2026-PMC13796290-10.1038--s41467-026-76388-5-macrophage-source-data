@@ -313,6 +313,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference for every reproduced cell |
 | `checks.py` | stream layout, bounds, near-misses, P values, group sizes |
 | `make_overlays.py` | digitises six plotted panels and compares them with the file |
+| `fetch_sources.py` | downloads the published PDFs that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv`, `figure_comparison.csv`, `figure_error_bars.csv` | measured dots, per-panel summary, Fig. 1f error bars |
 | `overlays/` | replots of the measured dots with the reproduced values |
 | `requirements.txt` | `numpy`, `scipy`, `pymupdf`, `matplotlib` |
@@ -326,7 +327,7 @@ python replay.py
 python checks.py
 Rscript replay.R
 Rscript generate.R
-python make_overlays.py   # needs the article and Supplementary Information PDFs in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
